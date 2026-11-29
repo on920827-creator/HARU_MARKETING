@@ -1,0 +1,41 @@
+/* 하루마케팅 블로그 — 홈페이지 정돈 규칙에 맞춘 읽기 중심 레이아웃 (크림 + 딥 버건디 + 탄) */
+body.blogpage{background:#F1ECE0;color:#241716}
+.blogpage .wrap{max-width:1080px;margin:0 auto;padding:0 clamp(20px,5vw,40px)}
+.blogpage .wrap.narrow{max-width:740px}
+.blogpage main.post{padding:clamp(110px,14vw,150px) 0 clamp(60px,8vw,100px)}
+.blogpage .kicker{font-size:12px;letter-spacing:.3em;color:#9C8658;font-weight:700;margin:0 0 10px}
+.blogpage h1.bt{font-family:var(--serif);font-weight:700;font-size:clamp(34px,5vw,54px);color:#590907;margin:0 0 14px;line-height:1.25}
+.blogpage .lead{color:#766A62;margin:0 0 44px;font-size:17px}
+.blogpage .cards2{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px}
+.blogpage .card{display:block;text-decoration:none;background:#fff;border-top:3px solid #590907;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.blogpage .card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(36,23,22,.45)}
+.blogpage .card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top}
+.blogpage .card div{padding:20px 22px 24px}
+.blogpage .card .d{margin:0 0 6px;color:#9C8658;font-size:13px;font-weight:600;letter-spacing:.06em}
+.blogpage .card h2{font-family:var(--serif);font-size:20px;line-height:1.45;color:#590907;margin:0 0 10px}
+.blogpage .card .x{margin:0;font-size:14.5px;color:#766A62;line-height:1.7;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.blogpage .crumb{margin:0 0 18px;font-size:13px;letter-spacing:.12em}
+.blogpage .crumb a{color:#9C8658;text-decoration:none;font-weight:600}
+.blogpage article h1{font-family:var(--serif);font-weight:700;font-size:clamp(28px,4.4vw,42px);line-height:1.35;color:#590907;margin:0 0 14px}
+.blogpage .meta{color:#766A62;font-size:14px;margin:0 0 36px;padding-bottom:22px;border-bottom:1px solid #D6CDBC}
+.blogpage .body{font-size:17.5px;line-height:1.95}
+.blogpage .body p{margin:0 0 20px}
+.blogpage .body h2{font-family:var(--serif);font-size:25px;color:#590907;margin:46px 0 16px;padding-top:10px;border-top:1px solid #D6CDBC}
+.blogpage .body ul,.blogpage .body ol{margin:0 0 22px;padding-left:1.3em;list-style:revert}
+.blogpage .body li{margin:0 0 10px;padding-left:4px}
+.blogpage .body li::marker{color:#9C8658;font-weight:700}
+.blogpage .body a{color:#590907;text-underline-offset:3px;word-break:break-all}
+.blogpage figure{margin:32px 0}
+.blogpage figure img{display:block;width:100%;height:auto;border:1px solid #D6CDBC}
+.blogpage figcaption{margin-top:8px;font-size:13px;color:#766A62;text-align:center}
+.blogpage .tags{margin:34px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.blogpage .tags span{font-size:13px;color:#766A62;border:1px solid #D6CDBC;padding:4px 12px;border-radius:20px}
+.blogpage .cta{margin-top:44px;padding:30px;background:#590907;color:#F4E8D2}
+.blogpage .cta p{margin:0 0 18px;font-size:17px;line-height:1.7}
+.blogpage .cta .btn{display:inline-block;background:#E8D2B5;color:#590907;text-decoration:none;padding:14px 26px;font-weight:700;border-radius:40px}
+.blogpage .bfoot{background:#241716;color:#C9BCA4;padding:44px 0 56px;font-size:14.5px;line-height:1.8}
+.blogpage .bfoot p{margin:0 0 8px}
+.blogpage .bfoot .bf-t{font-family:var(--serif);font-size:20px;color:#E8D2B5;font-weight:700}
+.blogpage .bfoot .bf-links a{color:#E8D2B5;margin-right:18px}
+.blogpage .bfoot .bf-note{font-size:13px;color:#9B8F7E}
+@media(max-width:560px){.blogpage .body{font-size:16.5px}.blogpage .cta{padding:24px}}

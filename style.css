@@ -427,3 +427,7 @@ footer .tel:hover{transform:none;box-shadow:none;background:#fff}
 /* 손글씨 문구: 기울임 없이 명조로 */
 .hand{transform:none;font-weight:400;font-size:clamp(20px,2.2vw,28px);color:var(--y-deep)}
 nav.solid{background:rgba(247,242,232,.9)}
+
+/* 블로그 링크 (푸터) */
+footer .blink{margin:18px 0 0}
+footer .blink a{color:var(--y);text-decoration:none;font-weight:600;letter-spacing:.04em;border-bottom:1px solid currentColor;padding-bottom:2px}
