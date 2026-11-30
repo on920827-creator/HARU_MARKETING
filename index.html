@@ -30,7 +30,7 @@
 <nav id="nav">
   <a class="brand" href="#top" id="navBrand"></a>
   <div class="links">
-    <a href="#top" class="on">Home</a><a href="#about">About</a><a href="#service">Service</a><a href="#channel">Channel</a><a href="#case">Case</a><a href="#price">Price</a><a href="./blog/">Blog</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    <a href="#top" class="on">홈</a><a href="#about">소개</a><a href="#service">서비스</a><a href="#channel">채널</a><a href="#case">사례</a><a href="#price">가격</a><a href="./blog/">블로그</a><a href="#faq">자주 묻는 질문</a><a href="#contact">문의</a>
   </div>
 </nav>
 
@@ -47,7 +47,6 @@
       <a class="btn line" id="heroTel" href="#">전화 상담</a>
     </div>
   </div>
-  <div class="scroll">SCROLL</div>
 </header>
 
 <div class="marquee" aria-hidden="true"><div class="tr" id="mq"></div></div>
@@ -208,7 +207,7 @@
 </div>
 
 <button class="bgm" id="bgm" type="button" aria-pressed="false" aria-label="배경음악 켜기"><span class="eq"><i></i><i></i><i></i><i></i></span><span class="lb">BGM</span></button>
-<a class="fab" id="fab" href="#">📞 상담 문의</a>
+<a class="fab" id="fab" href="#">상담 문의</a>
 
 <script src="./data.js"></script>
 <script src="./details.js"></script>
@@ -272,12 +271,12 @@ $("#features").innerHTML = D.channels.map((c, i) =>
   </article>`).join("");
 
 $("#cases").innerHTML = D.cases.map((c, i) =>
-  `<div class="case reveal" style="transition-delay:${(i % 2) * 90}ms"><div class="top"><span class="no">CASE ${esc(c.no)}</span><span class="tag">${esc(c.tag)}</span></div>
+  `<div class="case reveal" style="transition-delay:${(i % 2) * 90}ms"><div class="top"><span class="no">사례 ${esc(c.no)}</span><span class="tag">${esc(c.tag)}</span></div>
    <h3>${esc(c.name)}</h3><p>${esc(c.d)}</p><ul class="flow">${c.flow.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>`).join("");
 
 $("#ranks").innerHTML = D.ranks.map(r =>
   `<div class="box reveal"><h3>${esc(r.title)}</h3><table>
-    <thead><tr><th>KEYWORD</th><th>1주 차</th><th></th><th>4주 차</th><th>결과</th></tr></thead>
+    <thead><tr><th>키워드</th><th>1주 차</th><th></th><th>4주 차</th><th>결과</th></tr></thead>
     <tbody>${r.rows.map(x => `<tr><td>${esc(x[0])}</td><td>${esc(x[1])}</td><td class="arrow">→</td><td>${esc(x[2])}</td><td class="res"><span>${esc(x[3])}</span></td></tr>`).join("")}</tbody>
   </table><p class="note">※ ${esc(r.note)}</p></div>`).join("");
 

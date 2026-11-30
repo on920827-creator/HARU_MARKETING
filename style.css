@@ -431,3 +431,31 @@ nav.solid{background:rgba(247,242,232,.9)}
 /* 블로그 링크 (푸터) */
 footer .blink{margin:18px 0 0}
 footer .blink a{color:var(--y);text-decoration:none;font-weight:600;letter-spacing:.04em;border-bottom:1px solid currentColor;padding-bottom:2px}
+
+/* ===== AI 티 정리 (2026-11-30) =====
+   기준: unslop·frontend-design 점검. 영문 대문자 라벨, 의미 없는 번호, 반복 등장 효과, 한 단어 강조선, 장식 롤링 띠를 걷어 낸다.
+   되돌리려면 style.before-unslop.css / index.before-unslop.html 로 교체. */
+nav{letter-spacing:0;text-transform:none;font-size:14.5px}
+nav .brand{letter-spacing:.08em;font-size:13px}
+nav .links a{font-weight:500}
+
+/* 제목 위 영문 라벨, 스크롤 안내, 장식 롤링 띠 */
+.kicker,.scroll,.marquee{display:none}
+
+/* 순서가 아닌 목록의 번호(서비스·강점·계약·노출 기준·채널)는 숨김. 진행 단계(process)·사례 번호는 유지 */
+.card .no,.str .no,.ex .top .no,.feature .no,.feature .big{display:none}
+
+/* 섹션마다 떠오르는 등장 효과 제거: 첫 화면 진입 효과만 남김 */
+.reveal{opacity:1;transform:none;transition:none}
+
+/* 제목 속 한 단어 강조선 제거, 히어로 제목은 한 굵기로 */
+h2.t em,.dark h2.t em{background:none;color:inherit;font-style:normal}
+.hero h1 span:last-child{font-weight:300;background:none;padding:0}
+footer .big em{color:inherit;font-weight:inherit}
+
+/* 작은 라벨: 넓은 자간과 10~11px 글씨를 읽기 쉽게 */
+th,table.mini th{font-size:12px;letter-spacing:.04em}
+.panel h4,.km-box h4,.km-fit span{font-size:14px;letter-spacing:.02em}
+.case .no,.km-k,.pkg .badge,footer .who{font-size:12.5px;letter-spacing:.04em}
+.eyebrow{font-size:13.5px;letter-spacing:.04em}
+.vbadge{font-size:12px}
