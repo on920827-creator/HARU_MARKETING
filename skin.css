@@ -1,0 +1,163 @@
+/* 시안 A — BGROW식: 어두운 바탕, 큰 글자, 말수 적게 */
+:root{--serif:var(--sans);--cream:#0D0D0D;--cream2:#131313;--line:rgba(255,255,255,.12);--line-d:rgba(255,255,255,.12);--muted:#CFCFC9;--muted-d:#CFCFC9;--shadow:none}
+html,body{background:#0D0D0D;color:#FFFFFF}
+body{font-weight:400}
+::selection{background:#FFD43B;color:#0D0D0D}
+#progress{background:#FFD43B}
+nav{color:#FFFFFF;padding:22px clamp(20px,4vw,56px);font-size:13px;letter-spacing:.02em}
+nav.solid{background:rgba(13,13,13,.86);box-shadow:0 1px 0 rgba(255,255,255,.1)}
+nav .brand{font-weight:800;letter-spacing:.06em;font-size:15px}
+nav .links a{opacity:.6;font-weight:500}
+nav .links a::after{background:#FFD43B;height:1px}
+/* 히어로 */
+.hero{background:#0D0D0D;min-height:100vh;align-items:flex-start}
+.hero::after,.hero .orb{display:none}
+.hero .logo{display:none}
+.hero .inner{padding:120px clamp(20px,4vw,56px) 60px;max-width:1440px}
+.hero .inner::before{content:"HARU";display:block;font-weight:900;font-size:clamp(120px,27vw,420px);line-height:.82;letter-spacing:-.05em;color:#FFFFFF;margin:0 0 .12em -.04em}
+.hero h1{font-weight:700;font-size:clamp(28px,4.2vw,58px);line-height:1.18;letter-spacing:-.035em;color:#FFFFFF;max-width:1000px}
+.hero h1 span{display:inline}
+.hero h1 span:nth-child(2){color:#FFFFFF}
+.hero h1 span:last-child{font-weight:700;color:#FFD43B;background:none}
+.hero h1 span+span::before{content:" "}
+.hero .sub{color:#CFCFC9;max-width:640px;margin-top:26px;font-size:clamp(14.5px,1.3vw,17px)}
+.hand{color:#A9A9A3}
+.hero .btns{margin-top:34px}
+.btn{border-radius:4px;border-color:#FFFFFF;color:#FFFFFF;font-weight:600}
+.btn.dark{background:#FFD43B;border-color:#FFD43B;color:#0D0D0D}
+.btn.dark:hover{background:#fff;border-color:#fff;color:#0D0D0D;box-shadow:none}
+.btn.line{background:transparent;color:#FFFFFF}
+.btn.line:hover{background:#FFFFFF;color:#0D0D0D}
+/* 섹션 공통 */
+.sec,.dark,.yellow{background:#0D0D0D;color:#FFFFFF}
+.yellow{background:#111}
+section{border-top:1px solid rgba(255,255,255,.08)}
+.sec{padding:clamp(80px,12vh,150px) 0}
+.kicker{display:inline-flex!important;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;letter-spacing:.06em;color:#F4F4F0;gap:10px;margin-bottom:34px}
+.kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:#FFD43B}
+.dark .kicker,.feature.c .kicker{color:#F4F4F0}
+h2.t{font-weight:700;font-size:clamp(28px,3.8vw,52px);line-height:1.22;letter-spacing:-.04em;color:#FFFFFF}
+h2.t em,.dark h2.t em{color:#FFD43B;background:none}
+.about p{color:#CFCFC9}
+.kw li{background:transparent;border:1px solid rgba(255,255,255,.22);border-radius:3px;color:#F4F4F0;font-size:13px}
+.kw li:hover{background:#FFD43B;color:#0D0D0D;border-color:#FFD43B}
+.stat .n{font-weight:800;color:#FFFFFF}
+.stat .n sup{color:#FFD43B}
+.stat .l{color:#CFCFC9}
+/* 카드류 */
+.card,.ex,.case,.panel,.plist,.rk .box{background:#151515;border:1px solid rgba(255,255,255,.1);border-radius:4px;color:#FFFFFF}
+.card::before,.pkg::before{display:none}
+.card:hover,.ex:hover,.case:hover{transform:none;box-shadow:none;border-color:#FFD43B}
+.card h3,.ex h3,.case h3,.str h3,.tl h3,.prow h3{color:#FFFFFF;font-weight:700}
+.card p,.ex p,.case p,.str p,.tl p,.prow p,.panel li,.lead{color:#CFCFC9}
+.str{border-top:1px solid rgba(255,255,255,.12)}
+.str>div{border-right:1px solid rgba(255,255,255,.1)}
+.timeline::before,.tl::before{background:rgba(255,255,255,.18)}
+.ex li b,.panel:not(.why) li b,.feature.c .panel:not(.why) li b{background:none;color:#FFD43B}
+.ex .tag,.case .tag,.flow li,.pkg .badge,.vbadge,.rp,.ex .fm,.chg .new,.sb{background:transparent;border:1px solid rgba(255,255,255,.25);color:#F4F4F0;border-radius:3px}
+.panel.why{background:#FFD43B;border-color:#FFD43B;color:#0D0D0D}
+.panel.why li,.panel.why h4{color:#0D0D0D}
+.panel.why li b{background:none;color:#0D0D0D;font-weight:800}
+/* 채널 큰 블록 */
+.feature.a,.feature.b,.feature.c{background:#0D0D0D;color:#FFFFFF;border-top:1px solid rgba(255,255,255,.08)}
+.feature .big{-webkit-text-stroke:1px rgba(255,255,255,.06)}
+.feature h3{font-weight:700;color:#FFFFFF}
+.feature .no{color:#F4F4F0}
+.feature.c .panel{background:#151515}
+#channel{background:#0D0D0D}
+#channel p{color:#CFCFC9!important}
+/* 표·가격·FAQ */
+th{color:#CFCFC9}
+td{border-top-color:rgba(255,255,255,.1);color:#F4F4F0}
+td.res span{background:#FFD43B;color:#0D0D0D;border-radius:3px}
+.prow{border-bottom-color:rgba(255,255,255,.1)}
+.prow .p{color:#FFFFFF;font-weight:700}
+.pkg{background:#FFD43B;color:#0D0D0D;border-radius:4px}
+.pkg .badge{border-color:#0D0D0D;color:#0D0D0D}
+.pkg p,.pkg .pp,.pkg .pp small,.pkg h3{color:#0D0D0D}
+.pkg .pp{font-weight:800}
+.rec li,.pnote,.pextra{color:#CFCFC9}
+.fq{border-color:rgba(255,255,255,.12)}
+.fq summary{color:#FFFFFF}
+.fq p{color:#CFCFC9}
+table.mini td,table.mini th{color:#F4F4F0}
+/* 푸터 */
+footer{background:#0D0D0D;color:#FFFFFF;border-top:1px solid rgba(255,255,255,.1)}
+footer .big{font-weight:800;font-size:clamp(34px,6vw,84px);letter-spacing:-.05em;line-height:1.08;color:#FFFFFF}
+footer .big em{color:#FFD43B}
+footer .tel{color:#FFD43B}
+footer .who,footer .disc,footer .biz{color:#A9A9A3}
+.clinks a{border-color:rgba(255,255,255,.25);color:#FFFFFF;border-radius:3px;background:transparent}
+.clinks a:hover{background:#FFD43B;color:#0D0D0D;border-color:#FFD43B}
+.fab{background:#FFD43B;color:#0D0D0D;border-radius:4px}
+.bgm{background:#1a1a1a;color:#FFFFFF;border-color:rgba(255,255,255,.2)}
+.km-box{background:#151515;color:#FFFFFF}
+/* 보정 1 */
+.eyebrow{color:#CFCFC9}
+.eyebrow::before{background:#CFCFC9}
+.hero h1 span+span{margin-left:.28em}
+.ex li::before,.panel li::before,.rec li::before,.flow li+li::before{background:#FFD43B;color:#FFD43B}
+.vid,.dark .vid{background:#151515;border-color:rgba(255,255,255,.12);color:#FFFFFF}
+.vid *{color:inherit}
+.ar .at span,.pd .it,.chg p,.tip,.sc{color:#F4F4F0}
+.ab{background:rgba(255,255,255,.1)}
+.ab i{background:#CFCFC9}
+.ab i.gr,.ar.hi .ab i{background:#FFD43B}
+
+/* ===== 더 밝고 눈에 띄게 ===== */
+body{font-weight:500}
+.about p,.hero .sub,.card p,.ex p,.case p,.str p,.tl p,.prow p,.lead,.panel li,.rec li,.fq p,.pnote,.pextra{color:#D9D9D3;font-size:max(1em,15.5px)}
+.hero .sub{font-size:clamp(16px,1.5vw,19px);color:#E4E4DE}
+.hand{color:#FFD43B;opacity:.9}
+.eyebrow{color:#FFD43B;font-weight:700}
+.eyebrow::before{background:#FFD43B}
+nav .links a{opacity:.9;font-weight:600}
+nav .links a.on{color:#FFD43B}
+.kicker{color:#FFFFFF;font-weight:600}
+h2.t{color:#FFFFFF}
+.card h3,.ex h3,.case h3,.str h3,.tl h3,.prow h3,.feature h3,.fq summary{color:#FFFFFF}
+.card .no,.str .no,.ex .no,.tl .y,.case .no{color:#FFD43B}
+.stat .l,.stat .n sup{color:#FFD43B}
+.card,.ex,.case,.panel,.plist,.rk .box{background:#171717;border-color:rgba(255,255,255,.18)}
+td,th{color:#F4F4F0}
+.hand,footer .who,footer .disc,footer .biz{opacity:1}
+
+/* ===== 움직임 ===== */
+/* 1) 큰 HARU 글자: 아래에서 올라오며 열림, 스크롤하면 천천히 따라 움직임 */
+.hero .inner::before{animation:wm 1.5s cubic-bezier(.2,.8,.2,1) .1s both;translate:0 var(--hy,0px)}
+@keyframes wm{from{clip-path:inset(100% 0 0 0);transform:translateY(60px)}to{clip-path:inset(0 0 0 0);transform:none}}
+/* 2) 노란 띠 티커: 서비스 이름이 가로로 계속 흐름 */
+.marquee{display:block!important;background:#FFD43B;color:#0D0D0D;padding:22px 0;border-top:0;border-bottom:0}
+.marquee .tr{animation-duration:28s}
+.marquee span{font-family:var(--sans);font-weight:800;font-size:clamp(26px,3.6vw,50px);letter-spacing:-.02em;color:#0D0D0D;opacity:1;padding:0 34px}
+.marquee span::after{width:12px;height:12px;background:#0D0D0D;margin-left:68px}
+.marquee:hover .tr{animation-play-state:paused}
+/* 3) 스크롤하면 차례로 나타남 */
+.reveal{opacity:0;transform:translateY(46px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+h2.t.reveal{clip-path:inset(0 0 100% 0);transition:clip-path 1s cubic-bezier(.2,.8,.2,1),opacity .9s,transform .9s}
+h2.t.reveal.in{clip-path:inset(-10% 0 -10% 0)}
+/* 4) 마우스를 올리면 */
+.card,.ex,.case,.panel{transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s,background .3s}
+.card:hover,.ex:hover,.case:hover{transform:translateY(-8px);background:#1e1e1e;border-color:#FFD43B}
+.card .no,.str .no{transition:transform .45s}
+.card:hover .no{transform:translateX(6px)}
+.btn{transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.kw li{transition:transform .3s,background .3s}
+.kw li:hover{transform:translateY(-3px)}
+nav .links a:hover{color:#FFD43B;opacity:1}
+/* 5) 노란 점이 숨 쉬듯 */
+.kicker::before{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.7);opacity:.55}}
+@media(prefers-reduced-motion:reduce){.hero .inner::before,.kicker::before{animation:none}.marquee .tr{animation:none}.reveal,h2.t.reveal{opacity:1;transform:none;clip-path:none}}
+/* 보정: 인라인 색 덮어쓰기 */
+[style*="var(--ink)"]{color:#F4F4F0!important}
+[style*="color:#51472A"]{color:#D9D9D3!important}
+.kicker::before{animation:none}
+.kicker:hover::before{transform:scale(1.5)}
+.pextra{background:#171717;border:1px solid rgba(255,212,59,.5);color:#F4F4F0;border-radius:4px}
+.rec li::before{background:#FFD43B;color:#0D0D0D}
+footer .tel{background:#FFD43B;color:#0D0D0D;border:0;border-radius:4px}
+footer .tel:hover{background:#FFFFFF;color:#0D0D0D}
+footer .hand{color:#FFD43B}
