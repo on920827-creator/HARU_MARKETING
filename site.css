@@ -186,6 +186,7 @@ footer .info a{text-decoration:underline}
 .reveal.in{opacity:1;transform:none}
 
 @media(max-width:980px){
+  .w{min-height:0}.w .tag{margin-bottom:26px}.w h3{margin-top:0}
   .bento{grid-template-columns:repeat(2,1fr)}.b.w3,.b.w2,.b.w4{grid-column:span 1}.b.hl{grid-column:span 2}
   .work{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:1fr 1fr;border-top:0}.s{border-top:1px solid var(--line);margin-bottom:18px}
