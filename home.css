@@ -144,3 +144,5 @@ h1,h2,h3{word-spacing:.07em}.lead,.sum .m,.note,.cta p,.ev p,.ml{text-wrap:balan
 .say mark{color:inherit;font-weight:750;background:linear-gradient(transparent 58%,#ffe27a 58%);padding:0 2px}.say blockquote:first-child mark{background:linear-gradient(transparent 60%,#fff 60%)}
 .say footer,.say blockquote:nth-child(even) footer{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;margin:0;padding-top:16px;border-top:1px solid #dcd8cc;color:var(--k);font-size:16px}.say blockquote:first-child footer{border-color:#14131040}.say footer small{font-size:14px;font-weight:500;color:var(--s)}.say blockquote:first-child small{color:var(--sy)}
 @media(max-width:820px){.say{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:12px}}
+/* 음악이 나오는 동안에는 첫 화면에서도 끄는 버튼이 보입니다 */
+.bgm-on .bgm{opacity:1;visibility:visible}
