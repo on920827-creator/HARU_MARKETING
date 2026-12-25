@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>하루마케팅 | 제주 자영업자 온라인 마케팅 대행</title>
 <meta name="description" content="제주 자영업자의 네이버 플레이스·블로그, 당근, 인스타그램을 한 달 단위로 맡아 운영합니다. 진행 체크리스트와 월간 리포트로 하는 일을 보여 드립니다. 하루마케팅.">
-<meta name="theme-color" content="#0D0D0D">
+<meta name="theme-color" content="#FED020">
 <link rel="canonical" href="https://on920827-creator.github.io/HARU_MARKETING/">
 <meta property="og:url" content="https://on920827-creator.github.io/HARU_MARKETING/">
 <meta property="og:image" content="https://on920827-creator.github.io/HARU_MARKETING/og.png">
@@ -20,229 +20,32 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"하루마케팅","description":"제주 자영업자를 위한 네이버·당근·인스타그램 운영 대행","areaServed":"제주특별자치도","telephone":"010-5546-9514"}</script>
 <link rel="icon" href="./logo.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="./site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="./home.css">
 </head>
 <body>
-<div id="progress"></div>
-<nav id="nav">
-  <a class="brand" href="#top">HARU MARKETING</a>
-  <div class="links"><a href="#service">서비스</a><a href="#case">사례</a><a href="#process">진행 방식</a><a href="#why">운영 기준</a><a href="#price">가격</a><a href="./blog/index.html">블로그</a><a href="#faq">FAQ</a></div>
-  <a class="btn y cta" id="navCta" href="#contact">상담 신청</a>
-</nav>
-
-<header class="hero" id="top">
-  <div class="inner">
-    <div class="big rise r1" aria-hidden="true">HARU</div>
-    <div class="eyebrow rise r2" id="region"></div>
-    <h1 class="rise r3" id="h1"></h1>
-    <p class="sub rise r4" id="sub"></p>
-    <p class="hand rise r4" id="hand1"></p>
-    <div class="btns rise r5" id="heroBtns"></div>
-  </div>
-</header>
-
-<div class="mq" aria-hidden="true"><div class="tr" id="mq"></div></div>
-
-<section class="facts-sec"><div class="wrap"><div class="facts reveal" id="facts"></div></div></section>
-
-<section class="sec" id="service">
-  <div class="wrap">
-    <p class="k reveal">SERVICE</p>
-    <h2 class="reveal">사장님 가게가 <em>고객에게 닿도록</em><br>기획하고, 만들고, 운영합니다</h2>
-    <div class="bento" id="bento"></div>
-  </div>
-</section>
-
-<section class="sec" id="case" style="background:var(--bg2)">
-  <div class="wrap">
-    <p class="k reveal">WORK</p>
-    <h2 class="reveal">실제로 운영한 <em>사례</em></h2>
-    <div class="work" id="work"></div>
-    <p class="note" id="casesNote"></p>
-    <p class="vt reveal">고객이 직접 남긴 <em style="font-style:normal;color:var(--y)">후기</em></p>
-    <div class="voices" id="voices"></div>
-    <p class="note" id="voiceNote"></p>
-  </div>
-</section>
-
-<section class="sec" id="process">
-  <div class="wrap">
-    <p class="k reveal">PROCESS</p>
-    <h2 class="reveal">상담부터 월간 리포트까지,<br><em>다섯 단계</em>로 움직입니다</h2>
-    <div class="steps" id="steps"></div>
-    <p class="trustlead reveal" id="trustLead"></p>
-    <div class="trust">
-      <div class="panel reveal" id="chk"></div>
-      <div class="panel y reveal" id="rpt"></div>
-    </div>
-    <p class="note" id="trustNote"></p>
-    <div class="ph" id="contract"></div>
-  </div>
-</section>
-
-<section class="sec" id="why" style="background:var(--bg2)">
-  <div class="wrap">
-    <p class="k reveal">HOW WE WORK</p>
-    <h2 class="reveal">순위 조작 없이,<br><em>채널이 보는 기준</em>에 맞춥니다</h2>
-    <div class="acc reveal" id="acc"></div>
-    <p class="note" id="expNote"></p>
-  </div>
-</section>
-
-<section class="sec" id="price">
-  <div class="wrap">
-    <p class="k reveal">PRICE</p>
-    <h2 class="reveal">필요한 채널만,<br><em>한 달 단위</em>로 시작하세요</h2>
-    <div class="price reveal">
-      <div class="panel" id="plist"></div>
-      <div class="pkg" id="pkg"></div>
-    </div>
-    <p class="pnote" id="pextra"></p>
-    <p class="pnote" id="pnote"></p>
-  </div>
-</section>
-
-<section class="sec" id="faq" style="background:var(--bg2)">
-  <div class="wrap">
-    <p class="k reveal">FAQ</p>
-    <h2 class="reveal">자주 묻는 <em>질문</em></h2>
-    <div class="fq reveal" id="faqList"></div>
-  </div>
-</section>
-
-<footer id="contact">
-  <div class="wrap">
-    <div class="big">사장님은 매장에 집중하세요.<br>운영은 함께 고민합니다.</div>
-    <p class="sub" id="hand"></p>
-    <div class="btns" id="fBtns"></div>
-    <div class="info">
-      <div id="biz"></div>
-      <div id="fWho"></div>
-      <div id="disc"></div>
-      <div><a href="./blog/index.html">하루마케팅 블로그 보기 →</a></div>
-    </div>
-  </div>
-</footer>
-
-<button class="bgm" id="bgm" type="button" aria-pressed="false" aria-label="배경음악 켜기"><span class="eq"><i></i><i></i><i></i><i></i></span><span class="lb">BGM</span></button>
-<a class="fab" id="fab" href="#">상담 문의</a>
-
+<nav id="nav" aria-label="주 메뉴"><div class="in"><a class="brand" href="#top">하루마케팅</a><div class="m"><a href="#service">하는 일</a><a href="#case">사례</a><a href="#price">가격</a><a class="x" href="./blog/index.html">블로그</a><a class="x" href="#faq">질문</a></div><a class="btn" data-kakao>카톡 상담</a><button class="mb" id="mb" type="button" aria-expanded="false" aria-controls="mp">메뉴</button></div><div class="mp" id="mp" inert><a href="#maker">미리보기</a><a href="#service">하는 일</a><a href="#case">사례</a><a href="#price">가격</a><a href="#faq">질문</a><a href="./blog/index.html">블로그</a></div></nav>
+<main>
+<section class="hero" id="top"><div class="in"><h1><span>사장님은 매장에</span> <span>집중하세요</span></h1><div class="tx"><p class="lead" id="sub"></p><div class="row"><a class="btn" data-kakao>카카오톡으로 상담하기</a><a class="btn o" data-tel></a></div></div><img src="./img/team.webp" width="1388" height="937" alt="달력 위에 앉아 윙크하며 손을 흔드는 하루마케팅 대표 오누리, 양옆의 두 여성과 하얀 강아지" fetchpriority="high"></div></section>
+<div class="ev dk" id="ev" hidden><div class="in"><b>12월 이벤트, 31일에 끝나요 <span>월 45만 원</span></b><p>네이버 + 당근 관리, 신규 선착순 10곳, 부가세 별도</p><a href="./blog/2026-11-29-december-event.html">이벤트 조건 보기</a></div></div>
+<section class="talk"><div class="in"><div><h2>혹시 우리 가게 이야기인가요?</h2><p class="lead">하나라도 맞으면, 온라인은 저희가 맡고 사장님은 매장을 보시면 돼요.</p></div><ul><li>플레이스 사진이 몇 년 전 그대로예요</li><li>블로그 마지막 글이 몇 달 전이에요</li><li>당근 소식 쓸 시간이 도무지 안 나요</li><li>대행을 맡겨도 뭘 하는지 모르겠어요</li></ul></div></section>
+<section class="maker" id="maker"><div class="in"><div class="mk"><h2>우리 가게 소식으로 바꿔 보세요</h2><p class="lead">가게 이름을 적고 소식을 고르면 카드 한 장이 바로 바뀌어요.</p><label for="nm">가게 이름</label><input id="nm" maxlength="14" autocomplete="off" placeholder="예: 하루식당"><fieldset><legend>알리고 싶은 소식</legend><div id="kd"></div></fieldset><a class="btn" data-kakao id="mkgo">이런 소식 맡기기</a><p class="note">화면 예시예요. 실제 카드는 가게 사진과 이야기로 새로 만들어요.</p></div><figure class="cd" id="cd" aria-live="polite"><div class="ct"><b id="cn1"></b><p id="ch"></p><span id="cs"></span></div><img id="ci" src="./img/daangn.webp" alt=""></figure></div></section>
+<section class="chan" id="service"><div class="in"><h2>채널마다 하는 일이 달라요</h2><p class="lead">필요한 채널을 눌러 매달 무엇을 해 드리는지 확인해 보세요.</p><div class="tabs" id="tw"><div role="tablist" aria-label="채널" id="tabs"></div><div class="ov" id="ov" aria-hidden="true"></div></div><div id="panes"></div></div></section>
+<section class="show"><div class="in"><div><h2>한 일은 숫자로 보여 드려요</h2><p class="lead" id="tl"></p><ul class="pts" id="pts"></ul></div><div class="sheet"><header>진행 체크리스트 <small>눌러 보세요</small></header><div id="sheet"></div><p id="tn"></p></div></div></section>
+<section class="case dk" id="case"><div class="in"><h2>제주 가게들과 이렇게 일했어요</h2><ul class="li" id="cases"></ul><ul class="li sm" id="cases2"></ul><p class="note" id="cn"></p></div></section>
+<section id="review"><div class="in"><h2>사장님들이 직접 남긴 말</h2><div class="say" id="say"></div><p class="note" id="sn"></p></div></section>
+<section class="month"><div class="in"><h2>한 달은 이렇게 흘러가요</h2><ol id="steps"></ol><p class="c" id="ct"></p></div></section>
+<section id="price"><div class="in"><h2>필요한 것만 골라 보세요</h2><p class="lead">고르면 월 금액이 바로 나와요. 계약은 1개월 단위예요.</p><div class="bill"><div class="pick" id="pick"></div><div class="sum" aria-live="polite"><p>이렇게 맡기면</p><div class="n" id="n"></div><p class="m" id="pm"></p><a class="btn" data-kakao id="ask">이 구성으로 상담하기</a></div></div><p class="note" id="pn"></p></div></section>
+<section class="std two" id="why"><div class="in"><div><h2>순위를 조작하지 않아요</h2><p class="lead">대신 각 채널이 무엇을 보고 순위를 정하는지 알고, 거기에 맞춰 운영해요.</p></div><div><div class="acc" id="acc"></div><p class="note" id="en"></p></div></div></section>
+<section class="two" id="faq"><div class="in"><h2>많이 물어보시는 것</h2><div class="acc" id="fq"></div></div></section>
+</main>
+<section class="end" id="contact"><div class="in"><div class="tx"><h2>가게 이름만 보내 주세요</h2><p class="lead">지금 상태를 무료로 봐 드릴게요. 운영은 함께 고민합니다.</p><div class="row"><a class="btn" data-kakao>카카오톡으로 상담하기</a><a class="btn o" data-tel></a></div><p class="ml"><a data-mail>이메일로 보내기</a></p></div><img src="./img/desk.webp" width="1125" height="750" alt="안내 데스크에서 손을 흔들며 웃는 여성" loading="lazy"></div></section>
+<footer class="ft dk"><div class="in"><div id="biz"></div><div id="dc"></div><div>인물 사진은 AI로 만든 연출 이미지입니다.</div><div><a href="./blog/index.html">하루마케팅 블로그</a></div></div></footer>
+<button class="bgm" id="bgm" type="button" aria-pressed="false" aria-label="배경음악 켜기"><span class="eq"><i></i><i></i><i></i></span><span class="lb">BGM</span></button>
+<div class="bar"><a class="btn" data-tel="전화하기"></a></div>
+<div id="toast" role="status"></div>
 <script src="./data.js"></script>
 <script src="./bgm.js"></script>
-<script>
-const $ = s => document.querySelector(s);
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const D = siteData, tel = "tel:" + D.phone, pad = n => String(n).padStart(2, "0");
-const C = D.contact || {}, B = D.business || {};
-const won = n => n.toLocaleString("ko-KR");
-
-document.title = `${D.brand} | ${D.region}`;
-$("#region").textContent = D.region;
-$("#h1").innerHTML = D.tagline.map(t => `<span>${esc(t)}</span>`).join("");
-$("#sub").textContent = D.sub;
-$("#hand").textContent = D.hand; $("#hand1").textContent = D.hand;
-$("#fab").href = tel; $("#fab").textContent = "전화 " + D.phone;
-$("#navCta").href = C.kakao || tel;
-if (C.kakao) { $("#navCta").target = "_blank"; $("#navCta").rel = "noopener"; }
-
-$("#heroBtns").innerHTML = `<a class="btn y" href="#price">가격표 보기</a><a class="btn o" href="${tel}">전화 상담 ${esc(D.phone)}</a>` + (C.kakao ? `<a class="btn o" href="${esc(C.kakao)}" target="_blank" rel="noopener">카카오톡 1:1 상담</a>` : "");
-$("#fBtns").innerHTML = (C.kakao ? `<a class="btn d" href="${esc(C.kakao)}" target="_blank" rel="noopener">카카오톡 1:1 상담</a>` : "") + `<a class="btn l" href="${tel}">전화 ${esc(D.phone)}</a>` + (C.email ? `<a class="btn l" href="mailto:${esc(C.email)}">이메일 문의</a>` : "");
-
-$("#facts").innerHTML = D.stats.map(s => `<div class="fact"><div class="n"><span data-to="${s.n}">0</span><sup>${esc(s.unit)}</sup></div><div class="l">${esc(s.label)}</div></div>`).join("");
-
-const mqHtml = D.marquee.map(m => `<span>${esc(m)}</span>`).join("");
-$("#mq").innerHTML = mqHtml + mqHtml + mqHtml + mqHtml;
-
-/* 서비스: 벤토 (첫 카드 강조, 크기 섞기) */
-const span = ["w4 hl", "w2", "w2", "w4", "w3", "w3"];
-$("#bento").innerHTML = D.services.map((s, i) =>
-  `<div class="b ${span[i] || "w2"} reveal" style="transition-delay:${i * 70}ms"><span class="no">${pad(i + 1)}</span><h3>${esc(s.t).replace(/·/g, "⁠·")}</h3><p>${esc(s.d)}</p></div>`).join("");
-
-/* 사례 · 후기 */
-$("#work").innerHTML = D.cases.map((c, i) =>
-  `<div class="w reveal" style="transition-delay:${(i % 4) * 70}ms"><span class="tag">${esc(c.tag)}</span><h3>${esc(c.name)}</h3><p>${esc(c.d)}</p><ul>${c.flow.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>`).join("");
-$("#casesNote").textContent = D.casesNote ? "※ " + D.casesNote : "";
-const V = D.testimonials || [];
-$("#voices").innerHTML = V.map((v, i) => `<div class="v reveal" style="transition-delay:${(i % 2) * 90}ms"><p>“${esc(v.quote)}”</p><b>${esc(v.name)}</b></div>`).join("");
-$("#voiceNote").textContent = V.length && D.testimonialsNote ? "※ " + D.testimonialsNote : "";
-if (!V.length) document.querySelector(".vt").hidden = true;
-
-/* 진행 방식 */
-$("#steps").innerHTML = D.process.map((s, i) => `<div class="s reveal" style="transition-delay:${i * 90}ms"><span class="no">${pad(i + 1)}</span><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></div>`).join("");
-const T = D.transparency;
-$("#trustLead").textContent = T.lead;
-$("#chk").innerHTML = `<h3>${esc(T.checklist.t)}</h3><p class="tp">${esc(T.checklist.d)}</p><table><thead><tr><th>항목</th><th>목표</th><th>완료</th><th>진행률</th></tr></thead><tbody>${T.checklist.sample.map(r => `<tr>${r.map((x, j) => `<td${j == 3 ? ' class="r"' : ""}>${esc(x)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
-$("#rpt").innerHTML = `<h3>${esc(T.report.t)}</h3><p class="tp">${esc(T.report.d)}</p><ul>${T.report.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
-$("#trustNote").textContent = "※ " + T.note;
-$("#contract").innerHTML = D.contract.map(c => `<span class="btn o" style="cursor:default">${esc(c.t)}</span>`).join("");
-
-/* 운영 기준(아코디언): 채널 3 + 노출 기준 + 순위 기록 */
-const chan = D.channels.map(c =>
-  `<details><summary><span>${esc(c.t)}<small>${esc(c.lead)}</small></span></summary><div class="in">
-   <div class="panel"><h4>이렇게 합니다</h4><ul>${c.how.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
-   <div class="panel y"><h4>왜 이렇게 할까요?</h4><ul>${c.why.map(x => `<li>${x}</li>`).join("")}</ul></div></div></details>`).join("");
-const expo = `<details><summary><span>네이버는 이렇게 순위를 정합니다<small>검색광고 · 블로그 · 플레이스</small></span></summary><div class="in" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">${D.exposure.map(e =>
-  `<div class="panel"><span class="fm">${esc(e.formula)}</span><h3 style="font-size:20px">${esc(e.t)}</h3><ul>${e.items.map(x => `<li>${x}</li>`).join("")}</ul></div>`).join("")}</div></details>`;
-const rk = `<details><summary><span>키워드별 순위 변화 기록<small>네이버 플레이스 · 1~4주 차</small></span></summary><div class="in rkgrid">${D.ranks.map(r =>
-  `<div class="panel"><h3 style="font-size:19px">${esc(r.title)}</h3><table><thead><tr><th>키워드</th><th>1주</th><th>4주</th><th>결과</th></tr></thead><tbody>${r.rows.map(x => `<tr><td>${esc(x[0])}</td><td>${esc(x[1])}</td><td>${esc(x[2])}</td><td class="r">${esc(x[3])}</td></tr>`).join("")}</tbody></table><p class="note">※ ${esc(r.note)}</p></div>`).join("")}</div></details>`;
-$("#acc").innerHTML = chan + expo + rk;
-$("#expNote").textContent = "※ " + D.exposureNote;
-
-/* 가격 */
-$("#plist").innerHTML = D.pricing.items.map(p => `<div class="pr"><div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p></div><div class="p"><small>월</small>${won(p.p)}<small>원</small></div></div>`).join("");
-const k = D.pricing.pkg;
-$("#pkg").innerHTML = `<div><span class="bd">${esc(k.badge || "전체 서비스")}</span></div><div><h3>${esc(k.t)}</h3><p style="margin-top:10px;font-weight:600">${esc(k.d)}</p></div><div class="pp"><small>월</small>${won(k.p)}<small>원</small></div>`;
-$("#pextra").textContent = D.pricing.extra || "";
-$("#pextra").hidden = !D.pricing.extra;
-$("#pnote").textContent = D.pricing.note + (D.pricing.vat ? " " + D.pricing.vat : "");
-
-$("#faqList").innerHTML = D.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("");
-const biz = [B.name && `상호 ${B.name}`, B.ceo && `대표 ${B.ceo}`, B.regNo && `사업자등록번호 ${B.regNo}`, B.address && `주소 ${B.address}`].filter(Boolean);
-$("#biz").innerHTML = biz.map(x => `<span style="white-space:nowrap">${esc(x)}</span>`).join(" · "); $("#biz").hidden = !biz.length;
-$("#fWho").textContent = `${D.brandEn} · ${D.region}`;
-$("#disc").textContent = D.disclaimer;
-
-
-/* 문장 단위 줄바꿈: 마침표 뒤에서 새 줄로 */
-(function(){
-  const re = /([다요죠음함임됨까])\.\s+(?=\S)/g;
-  document.querySelectorAll("p, li, .l, .info div").forEach(el => {
-    if (el.closest("table")) return;
-    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), list = [];
-    while (w.nextNode()) list.push(w.currentNode);
-    list.forEach(n => {
-      if (!re.test(n.nodeValue)) { re.lastIndex = 0; return; }
-      re.lastIndex = 0;
-      const parts = n.nodeValue.replace(re, "$1.@@BR@@").split("@@BR@@");
-      const f = document.createDocumentFragment();
-      parts.forEach((t, i) => { if (i) f.appendChild(document.createElement("br")); f.appendChild(document.createTextNode(t)); });
-      n.replaceWith(f);
-    });
-  });
-})();
-
-/* 스크롤 등장 · 카운트업 */
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
-document.querySelectorAll(".reveal").forEach(el => io.observe(el));
-const co = new IntersectionObserver(es => es.forEach(e => {
-  if (!e.isIntersecting) return; co.unobserve(e.target);
-  const to = +e.target.dataset.to, t0 = performance.now();
-  (function tick(t) { const p = Math.min(1, (t - t0) / 1600); e.target.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(tick); })(t0);
-}), { threshold: .8 });
-document.querySelectorAll("[data-to]").forEach(el => co.observe(el));
-
-/* 진행선 · 내비 */
-const navLinks = [...document.querySelectorAll("nav .links a")], ids = navLinks.map(a => a.getAttribute("href")).filter(h => h[0] === "#");
-function onScroll() {
-  const y = scrollY, h = document.documentElement;
-  $("#progress").style.width = (y / (h.scrollHeight - innerHeight) * 100) + "%";
-  $("#nav").classList.toggle("solid", y > 60);
-  let cur = -1; ids.forEach((id, i) => { const el = $(id); if (el && el.getBoundingClientRect().top < innerHeight * .4) cur = i; });
-  navLinks.forEach(a => a.classList.toggle("on", ids.indexOf(a.getAttribute("href")) === cur));
-}
-addEventListener("scroll", onScroll, { passive: true }); onScroll();
-</script>
-<script src="./skin.js"></script>
+<script src="./home.js"></script>
 </body>
 </html>
