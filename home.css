@@ -131,3 +131,7 @@ h1,h2,h3{word-spacing:.07em}.lead,.sum .m,.note,.cta p,.ev p,.ml{text-wrap:balan
 /* 실사 사진 자리 */
 .pane .hd img{aspect-ratio:16/9;object-fit:cover;object-position:50% 30%}.cd img{height:46%;object-fit:cover;object-position:50% 22%}.cd .ct{padding-top:7.5%}.end img{aspect-ratio:3/2;object-fit:cover}
 @media(max-width:900px){.cd img{height:41%}}@media(min-width:901px){.cd img{height:44%}}
+/* 실제 글꼴(Pretendard) 기준 큰 제목 자간, 낮은 노트북 화면 */
+.hero h1{letter-spacing:-.035em;word-spacing:.02em}
+@media(min-width:1001px){.hero h1{font-size:clamp(76px,min(11.2vw,17.4svh),160px)}.hero .in{height:clamp(540px,calc(100svh - 170px),800px)}.hero img{width:min(50%,660px,calc((100svh - 190px)*1.12));min-width:480px}}
+@media(max-width:480px){.hero h1{font-size:13.2vw}}
