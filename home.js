@@ -23,9 +23,9 @@ let ki=-1;const card=()=>{const n=$('#nm').value.trim()||'우리 가게',v=+$('#
 $('#nm').addEventListener('input',card);$('#kd').addEventListener('change',card);card();K.forEach(k=>{new Image().src=`./img/${k.i}.webp`});
 
 /* 채널 탭 */
-const pic=['naver','daangn','insta'],tabs=$('#tabs'),panes=$('#panes');
+const pic=['naver-ceo','daangn','insta'],alts=['돋보기를 들고 사진 시안을 살피는 하루마케팅 대표 오누리','',''],tabs=$('#tabs'),panes=$('#panes');
 tabs.innerHTML=D.channels.map((c,i)=>`<button role="tab" id="t${i}" aria-controls="p${i}" aria-selected="${!i}" tabindex="${i?-1:0}">${esc(c.t)}</button>`).join('');
-panes.innerHTML=D.channels.map((c,i)=>`<div class="pane" role="tabpanel" id="p${i}" aria-labelledby="t${i}"${i?' hidden':''}><div class="hd"><h3>${esc(c.lead)}</h3><ul class="why">${c.why.map(x=>`<li>${x}</li>`).join('')}</ul><img src="./img/${pic[i]}.webp" alt="" loading="lazy"></div><div class="tx"><h4>맡기시면 하는 일</h4><ul>${c.how.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`).join('');
+panes.innerHTML=D.channels.map((c,i)=>`<div class="pane" role="tabpanel" id="p${i}" aria-labelledby="t${i}"${i?' hidden':''}><div class="hd"><h3>${esc(c.lead)}</h3><ul class="why">${c.why.map(x=>`<li>${x}</li>`).join('')}</ul><img src="./img/${pic[i]}.webp" alt="${alts[i]}" loading="lazy"></div><div class="tx"><h4>맡기시면 하는 일</h4><ul>${c.how.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`).join('');
 /* 고른 탭의 색은 덮개를 잘라 보여 주는 방식이라 글자색까지 한 번에 바뀝니다 */
 const tb=[...tabs.children],ov=$('#ov');ov.innerHTML=D.channels.map(c=>`<span>${esc(c.t)}</span>`).join('');
 const clip=still=>{const b=tb.find(x=>x.getAttribute('aria-selected')==='true');ov.style.transitionDuration=still?'0s':'';ov.style.clipPath=`inset(0 ${tabs.offsetWidth-b.offsetLeft-b.offsetWidth}px 0 ${b.offsetLeft}px round 14px)`};
@@ -44,7 +44,9 @@ rows.forEach((_,i)=>paint(i));$('#sheet').addEventListener('click',e=>{const b=e
 /* 사례·후기·한 달 */
 const row=c=>`<li><div><h3>${esc(c.name)}</h3><p class="t">${esc(c.tag)}</p></div><div><p class="d">${esc(c.d)}</p><p class="f">${c.flow.map(esc).join(', ')}</p></div></li>`,anon=c=>/^제주 .*(업체|매장)$/.test(c.name);
 $('#cases').innerHTML=D.cases.filter(c=>!anon(c)).map(row).join('');$('#cases2').innerHTML=D.cases.filter(anon).map(row).join('');$('#cn').textContent=D.casesNote||'';
-const V=D.testimonials||[];$('#review').hidden=!V.length;$('#say').innerHTML=V.map(v=>`<blockquote><p>${esc(v.quote)}</p><footer>${esc(v.name)}</footer></blockquote>`).join('');$('#sn').textContent=D.testimonialsNote||'';
+const V=D.testimonials||[];$('#review').hidden=!V.length;$('#say').innerHTML=V.map(v=>{const [from,...who]=v.name.split(' · '),hl=x=>v.key&&x.includes(v.key)?x.replace(v.key,'\u0001'+v.key+'\u0002'):x;
+  const lines=hl(v.quote).split(/(?<=[^.][.?!]\u0002?)\s+/).map(x=>`<span>${esc(x).replace('\u0001','<mark>').replace('\u0002','</mark>')}</span>`).join('');
+  return `<blockquote><p>${lines}</p><footer><b>${esc(who.join(' · ')||from)}</b>${who.length?`<small>${esc(from)}</small>`:''}</footer></blockquote>`}).join('');$('#sn').textContent=D.testimonialsNote||'';
 $('#steps').innerHTML=D.process.map(s=>`<li><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></li>`).join('');$('#ct').innerHTML=D.contract.map(c=>`<span>${esc(c.t)}</span>`).join('');
 
 /* 가격 고르기 */
