@@ -44,9 +44,10 @@ rows.forEach((_,i)=>paint(i));$('#sheet').addEventListener('click',e=>{const b=e
 /* 사례·후기·한 달 */
 const row=c=>`<li><div><h3>${esc(c.name)}</h3><p class="t">${esc(c.tag)}</p></div><div><p class="d">${esc(c.d)}</p><p class="f">${c.flow.map(esc).join(', ')}</p></div></li>`,anon=c=>/^제주 .*(업체|매장)$/.test(c.name);
 $('#cases').innerHTML=D.cases.filter(c=>!anon(c)).map(row).join('');$('#cases2').innerHTML=D.cases.filter(anon).map(row).join('');$('#cn').textContent=D.casesNote||'';
-const V=D.testimonials||[];$('#review').hidden=!V.length;$('#say').innerHTML=V.map(v=>{const [from,...who]=v.name.split(' · '),hl=x=>v.key&&x.includes(v.key)?x.replace(v.key,'\u0001'+v.key+'\u0002'):x;
+const V=D.testimonials||[];$('#review').hidden=!V.length;const quotes=V.map(v=>{const [from,...who]=v.name.split(' · '),hl=x=>v.key&&x.includes(v.key)?x.replace(v.key,'\u0001'+v.key+'\u0002'):x;
   const lines=hl(v.quote).split(/(?<=[^.][.?!]\u0002?)\s+/).map(x=>`<span>${esc(x).replace('\u0001','<mark>').replace('\u0002','</mark>')}</span>`).join('');
-  return `<blockquote><p>${lines}</p><footer><b>${esc(who.join(' · ')||from)}</b>${who.length?`<small>${esc(from)}</small>`:''}</footer></blockquote>`}).join('');$('#sn').textContent=D.testimonialsNote||'';
+  return `<blockquote><p>${lines}</p><footer><b>${esc(who.join(' · ')||from)}</b>${who.length?`<small>${esc(from)}</small>`:''}</footer></blockquote>`});$('#say').innerHTML=quotes.slice(0,4).join('');$('#say2').innerHTML=quotes.slice(4).join('');
+const sb=$('#sayb');sb.hidden=quotes.length<5;sb.textContent=`후기 ${quotes.length-4}개 더 보기`;sb.addEventListener('click',()=>{const s=$('#say2');s.hidden=!s.hidden;sb.setAttribute('aria-expanded',!s.hidden);sb.textContent=s.hidden?`후기 ${quotes.length-4}개 더 보기`:'후기 접기'});$('#sn').textContent=D.testimonialsNote||'';
 $('#steps').innerHTML=D.process.map(s=>`<li><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></li>`).join('');$('#ct').innerHTML=D.contract.map(c=>`<span>${esc(c.t)}</span>`).join('');
 
 /* 가격 고르기 */
