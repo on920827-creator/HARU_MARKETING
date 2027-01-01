@@ -17,13 +17,13 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!mp.inert){menu(false);mb.fo
 document.addEventListener('pointerdown',e=>{if(!mp.inert&&!e.target.closest('nav'))menu(false)});
 
 /* 우리 가게 카드 미리보기 */
-const K=[{t:'새 메뉴·상품',h:'새로 나왔어요',s:'이번 주부터 만나 보세요',i:'insta',c:'a'},{t:'이번 달 이벤트',h:'이번 달 이벤트 시작해요',s:'자세한 내용은 채팅으로 물어보세요',i:'daangn',c:'b'},{t:'휴무 안내',h:'쉬는 날 알려 드려요',s:'방문 전에 확인해 주세요',i:'rest',c:'c'}];
+const K=[{t:'새 메뉴·상품',h:'새로 나왔어요',s:'이번 주부터 만나 보세요',i:'hana-megaphone',c:'a'},{t:'이번 달 이벤트',h:'이번 달 이벤트 시작해요',s:'자세한 내용은 채팅으로 물어보세요',i:'hana-megaphone',c:'b'},{t:'휴무 안내',h:'쉬는 날 알려 드려요',s:'방문 전에 확인해 주세요',i:'hana-megaphone',c:'c'}];
 $('#kd').innerHTML=K.map((k,i)=>`<label><input type="radio" name="kd" value="${i}"${i===1?' checked':''}><span>${k.t}</span></label>`).join('');
 let ki=-1;const card=()=>{const n=$('#nm').value.trim()||'우리 가게',v=+$('#kd input:checked').value,k=K[v];$('#cn1').textContent=n;if(v!==ki){$('#ch').textContent=k.h;$('#cs').textContent=k.s;$('#ci').src=`./img/${k.i}.webp`;$('#cd').dataset.c=k.c;if(ki>=0&&!matchMedia('(prefers-reduced-motion:reduce)').matches)$('#cd').animate([{clipPath:'inset(0 0 100% 0 round 28px)'},{clipPath:'inset(0 0 0 0 round 28px)'}],{duration:280,easing:'cubic-bezier(.23,1,.32,1)'});ki=v}};
 $('#nm').addEventListener('input',card);$('#kd').addEventListener('change',card);card();K.forEach(k=>{new Image().src=`./img/${k.i}.webp`});
 
 /* 채널 탭 */
-const pic=['naver-ceo','daangn','insta'],alts=['돋보기를 들고 사진 시안을 살피는 하루마케팅 대표 오누리','',''],tabs=$('#tabs'),panes=$('#panes');
+const pic=['yunseul-check','daangn','insta'],alts=['청진기로 작은 가게 모형을 살피는 하루마케팅 윤슬','',''],tabs=$('#tabs'),panes=$('#panes');
 tabs.innerHTML=D.channels.map((c,i)=>`<button role="tab" id="t${i}" aria-controls="p${i}" aria-selected="${!i}" tabindex="${i?-1:0}">${esc(c.t)}</button>`).join('');
 panes.innerHTML=D.channels.map((c,i)=>`<div class="pane" role="tabpanel" id="p${i}" aria-labelledby="t${i}"${i?' hidden':''}><div class="hd"><h3>${esc(c.lead)}</h3><ul class="why">${c.why.map(x=>`<li>${x}</li>`).join('')}</ul><img src="./img/${pic[i]}.webp" alt="${alts[i]}" loading="lazy"></div><div class="tx"><h4>맡기시면 하는 일</h4><ul>${c.how.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`).join('');
 /* 고른 탭의 색은 덮개를 잘라 보여 주는 방식이라 글자색까지 한 번에 바뀝니다 */
