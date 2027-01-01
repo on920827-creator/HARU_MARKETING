@@ -6,7 +6,7 @@ all('[data-kakao]').forEach(a=>{a.href=C.kakao||tel;if(C.kakao){a.target='_blank
 all('[data-tel]').forEach(a=>{a.href=tel;a.textContent=a.dataset.tel||'전화 '+D.phone});
 all('[data-mail]').forEach(a=>C.email?a.href='mailto:'+C.email:a.remove());
 $('#sub').textContent=D.sub;
-const now=new Date(),event=now>=new Date(2026,11,1)&&now<new Date(2027,0,1);$('#ev').hidden=!event;
+const now=new Date(),event=now>=new Date('2027-01-01T00:00+09:00')&&now<new Date('2027-02-01T00:00+09:00');$('#ev').hidden=!event;
 
 const sent=t=>esc(t).replace(/·/g,"\u2060·\u2060").split(/(?<=[.?!])\s+/).map(x=>`<span class="sn">${x}</span>`).join(' ');
 
@@ -54,9 +54,9 @@ const P=D.pricing;$('#pick').innerHTML=P.items.map((p,i)=>`<label><input type="c
 $('#pn').textContent=P.note.replace(/^※\s*/,'')+' '+(P.vat||'');
 let msg='';
 const calc=()=>{const s=all('#pick input:checked').map(e=>+e.value),t=s.reduce((a,i)=>a+P.items[i].p,0),ev=event&&s.join()==='0,1,2',f=ev?450000:t;
-  $('#n').innerHTML=s.length?(ev?`<s>${man(t)}</s>`:'')+'월 '+man(f):'골라 주세요';
-  $('#pm').innerHTML=sent(!s.length?'맡기고 싶은 채널을 하나 이상 눌러 주세요.':ev?'12월 이벤트 금액이에요. 31일까지 결제하신 신규 선착순 10곳에 적용돼요.':s.length===P.items.length?P.pkg.t+' 구성이에요. '+P.pkg.d:'부가세 별도, 1개월 단위 계약이에요.');
-  msg=s.length?`안녕하세요, 홈페이지 보고 연락드려요.\n맡기고 싶은 것: ${s.map(i=>P.items[i].t).join(', ')}\n홈페이지 금액: 월 ${won(f)} (부가세 별도)\n가게 이름: `:''};
+  $('#n').innerHTML=s.length?(ev?`<s>${man(t)}</s>`:'')+(ev?'<small>첫 달</small> ':'')+'월 '+man(f):'골라 주세요';
+  $('#pm').innerHTML=sent(!s.length?'맡기고 싶은 채널을 하나 이상 눌러 주세요.':ev?'무료 진단 후 1월 31일까지 계약하시면 적용되는 첫 달 금액이에요. 부가세 별도예요.':s.length===P.items.length?P.pkg.t+' 구성이에요. '+P.pkg.d:'부가세 별도, 1개월 단위 계약이에요.');
+  msg=s.length?`안녕하세요, 홈페이지 보고 연락드려요.\n맡기고 싶은 것: ${s.map(i=>P.items[i].t).join(', ')}\n홈페이지 금액: ${ev?'1월 이벤트 첫 달 ':''}월 ${won(f)} (부가세 별도)\n가게 이름: `:''};
 $('#pick').addEventListener('change',()=>{calc();const n=$('#n');n.classList.add('ch');requestAnimationFrame(()=>requestAnimationFrame(()=>n.classList.remove('ch')))});calc();
 let tt;
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),3600)};
