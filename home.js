@@ -23,7 +23,7 @@ let ki=-1;const card=()=>{const n=$('#nm').value.trim()||'우리 가게',v=+$('#
 $('#nm').addEventListener('input',card);$('#kd').addEventListener('change',card);card();K.forEach(k=>{new Image().src=`./img/${k.i}.webp`});
 
 /* 채널 탭 */
-const pic=['yunseul-check','daangn','insta'],alts=['청진기로 작은 가게 모형을 살피는 하루마케팅 윤슬','',''],tabs=$('#tabs'),panes=$('#panes');
+const pic=['yunseul-check','hana-megaphone','insta'],alts=['청진기로 작은 가게 모형을 살피는 하루마케팅 윤슬','메가폰을 들고 활짝 웃는 하루마케팅 하나',''],tabs=$('#tabs'),panes=$('#panes');
 tabs.innerHTML=D.channels.map((c,i)=>`<button role="tab" id="t${i}" aria-controls="p${i}" aria-selected="${!i}" tabindex="${i?-1:0}">${esc(c.t)}</button>`).join('');
 panes.innerHTML=D.channels.map((c,i)=>`<div class="pane" role="tabpanel" id="p${i}" aria-labelledby="t${i}"${i?' hidden':''}><div class="hd"><h3>${esc(c.lead)}</h3><ul class="why">${c.why.map(x=>`<li>${x}</li>`).join('')}</ul><img src="./img/${pic[i]}.webp" alt="${alts[i]}" loading="lazy"></div><div class="tx"><h4>맡기시면 하는 일</h4><ul>${c.how.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`).join('');
 /* 고른 탭의 색은 덮개를 잘라 보여 주는 방식이라 글자색까지 한 번에 바뀝니다 */
