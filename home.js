@@ -42,7 +42,7 @@ const paint=i=>{const r=rows[i],b=$('#sheet').children[i],p=r.d/r.g;b.children[1
 rows.forEach((_,i)=>paint(i));$('#sheet').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const r=rows[b.dataset.i];r.d=r.d>=r.g?0:r.d+1;paint(+b.dataset.i)});
 
 /* 사례·후기·한 달 */
-const row=c=>`<li><div><h3>${esc(c.name)}</h3><p class="t">${esc(c.tag)}</p></div><div><p class="d">${esc(c.d)}</p><p class="f">${c.flow.map(esc).join(', ')}</p></div></li>`,anon=c=>/^제주 .*(업체|매장)$/.test(c.name);
+const row=c=>`<li><div><h3>${esc(c.name)}</h3><p class="t">${esc(c.tag)}</p></div><div><p class="d">${esc(c.d)}</p><p class="f">${c.flow.map(esc).join(', ')}</p></div></li>`,anon=c=>!c.full&&/^제주 .*(업체|매장)$/.test(c.name);
 $('#cases').innerHTML=D.cases.filter(c=>!anon(c)).map(row).join('');$('#cases2').innerHTML=D.cases.filter(anon).map(row).join('');$('#cn').textContent=D.casesNote||'';
 const V=D.testimonials||[];$('#review').hidden=!V.length;const quotes=V.map(v=>{const [from,...who]=v.name.split(' · '),hl=x=>v.key&&x.includes(v.key)?x.replace(v.key,'\u0001'+v.key+'\u0002'):x;
   const lines=hl(v.quote).split(/(?<=[^.][.?!]\u0002?)\s+/).map(x=>`<span>${esc(x).replace('\u0001','<mark>').replace('\u0002','</mark>')}</span>`).join('');
